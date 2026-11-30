@@ -1,3 +1,8 @@
+---
+name: component-builder-skill
+description: Guide for building reusable UI components for MeCal with React 18, Vite, CSS Modules, 8pt grid, and design tokens.
+---
+
 # Skill: Component Builder
 
 ## Purpose

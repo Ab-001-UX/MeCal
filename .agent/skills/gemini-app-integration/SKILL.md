@@ -1,3 +1,8 @@
+---
+name: gemini-app-integration
+description: Guide for integrating Google Gemini API (gemini-1.5-flash) into MeCal for food recognition and localized meal recommendations.
+---
+
 # Skill: Gemini App Integration
 
 ## Purpose

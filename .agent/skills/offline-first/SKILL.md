@@ -1,3 +1,8 @@
+---
+name: offline-first
+description: Implementation guide for offline-first capabilities in MeCal using IndexedDB queue, sync listeners, and optimistic UI updates.
+---
+
 # Skill: Offline-First Pattern
 
 ## Purpose

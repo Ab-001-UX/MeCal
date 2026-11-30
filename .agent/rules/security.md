@@ -1,3 +1,7 @@
+---
+trigger: always_on
+---
+
 # security.md — MeCal
 
 ## Guiding Principle

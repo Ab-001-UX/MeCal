@@ -1,3 +1,8 @@
+---
+name: db-migration-runner
+description: Instructions for modifying the Prisma database schema, generating and running migrations, and verifying data scoping in MeCal.
+---
+
 # Skill: DB Migration Runner
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: camera-image-upload
+description: Implementation guide for the food scanning and image upload flow in MeCal, covering Cloudinary storage, Gemini API processing, and client-side capture.
+---
+
 # Skill: Camera and Image Upload
 
 ## Purpose

@@ -1,3 +1,7 @@
+---
+trigger: always_on
+---
+
 # design-system.md — MeCal
 
 ## Guiding Principle

@@ -1,3 +1,7 @@
+---
+trigger: always_on
+---
+
 # architecture.md — MeCal
 
 ## Guiding Principle
